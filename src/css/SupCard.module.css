@@ -1,0 +1,21 @@
+.superCard{
+    flex: 1;
+    margin: 0.5rem !important;
+    width: 400px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.superCard img {
+    width: 150px;
+    flex:3;
+}
+.superCard:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(145, 144, 144, 0.1);
+}
+
+.priceBox {
+    color: #1a5c3b;
+    display: inline-block;
+}
